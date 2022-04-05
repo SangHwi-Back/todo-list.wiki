@@ -6,10 +6,8 @@
 
 |  | Nick | github ID | MBTI |
 | --- | --- | --- | --- |
-| BE | Lucid | leejohy-0223 | INFJ |
-|  | Tany | juni8453 | ISTP |
-| iOS | Beck | SangHwi-Back | ENTJ |
-|  | Rosa | Jinsujin | INFP |
-
-
+| BE | [Lucid](https://github.com/leejohy-0223) | leejohy-0223 | INFJ |
+|  | Tany | [juni8453](https://github.com/juni8453) | ISTP |
+| iOS | Beck | [SangHwi-Back](https://github.com/SangHwi-Back) | ENTJ |
+|  | Rosa | [Jinsujin](https://github.com/Jinsujin) | INFP |
 
